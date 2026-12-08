@@ -32,7 +32,7 @@
 ### 💻 Programming Languages
 
 <p>
-  <img src="https://skillicons.dev/icons?i=python,cpp,java,js" />
+  <img src="https://skillicons.dev/icons?i=python,cpp" />
 </p>
 
 ### 📊 Data Science & Data Analysis
@@ -86,14 +86,6 @@ Machine Learning application that predicts delivery time using order, traffic, w
 **Tech Stack:** Python | Pandas | Scikit-learn | XGBoost | FastAPI
 
 🔗 [View Project](https://github.com/Anshuraj38/Delivery-Time-Prediction)
-
-### 🌾 Business2Farmer
-
-A demo platform connecting farmers directly with manufacturers to help farmers sell their crops without intermediaries.
-
-**Tech Stack:** HTML | CSS | Bootstrap | JavaScript
-
-🔗 [Live Demo](https://business2farmer.netlify.app/)
 
 ---
 
