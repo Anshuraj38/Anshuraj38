@@ -32,7 +32,7 @@
 ### 🛠️ Tech Stack
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=python,java,cpp,git,github,fastapi,flask,mysql,html,css,js,pytorch&perline=6"
+  <img src="https://skillicons.dev/icons?i=python,cpp,git,github,fastapi,flask,mysql,html,css,pytorch&perline=6"
   alt="Technical skills" />
 </p>
 
